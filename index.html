@@ -120,6 +120,21 @@
           row-gap: 0.45rem;
         }
       }
+      .podcast-layout {
+        margin-top: 0;
+      }
+      .podcast-layout .bio {
+        margin-top: 1.4rem;
+      }
+      .podcast-layout .listen {
+        margin-top: 0;
+        padding-top: 0;
+      }
+      @media (min-width: 960px) {
+        .podcast-layout {
+          align-items: center;
+        }
+      }
     </style>
   </head>
   <body>
@@ -410,15 +425,17 @@
 
       <section class="section band" aria-labelledby="podcast-title">
         <div class="wrap">
-          <p class="section-kicker" id="podcast"><span>03</span> Podcast</p>
-          <h2 id="podcast-title" class="show-title">
-            <cite>No, But Seriously Though</cite>
-          </h2>
           <div class="podcast-layout">
-            <p class="bio podcast-copy">
-              Co-hosted with his brother Dave Bishop — two Canadian brothers talking comedy and
-              hanging out with guests including Jim Norton, Jon Dore, Jay Larson, Leah Rudick, Sam Tripoli, and more.
-            </p>
+            <div class="podcast-copy">
+              <p class="section-kicker" id="podcast"><span>03</span> Podcast</p>
+              <h2 id="podcast-title" class="show-title">
+                <cite>No, But Seriously Though</cite>
+              </h2>
+              <p class="bio">
+                Co-hosted with his brother Dave Bishop — two Canadian brothers talking comedy and
+                hanging out with guests including Jim Norton, Jon Dore, Jay Larson, Leah Rudick, Sam Tripoli, and more.
+              </p>
+            </div>
             <ul class="listen">
               <li>
                 <a
