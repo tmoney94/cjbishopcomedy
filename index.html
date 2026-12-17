@@ -18,7 +18,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://cjbishopcomedy.com" />
     <meta name="twitter:card" content="summary" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./favicon.svg?v=2" type="image/svg+xml" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,6 +36,91 @@
     </script>
     <script type="module" crossorigin src="/assets/index-DQk2o-I1.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-fteSiasI.css">
+    <style>
+      .show-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-top: 2.2rem;
+      }
+      .show-card {
+        display: flex;
+        flex-direction: column;
+        gap: 1.15rem;
+        margin: 0;
+        padding: 1.15rem 1.15rem 1.2rem;
+        background: var(--bg-raised);
+        border: 1px solid var(--line);
+      }
+      .show-copy {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
+      .show-badge {
+        align-self: flex-start;
+        margin: 0;
+        padding: 0.48rem 0.62rem 0.4rem;
+        background: var(--accent);
+        color: #14110e;
+        font-family: Space Grotesk Variable, Avenir Next, Segoe UI, sans-serif;
+        font-weight: 700;
+        font-size: 0.95rem;
+        letter-spacing: 0.08em;
+        line-height: 1;
+      }
+      .show-city {
+        margin: 0;
+        font-family: Space Grotesk Variable, Avenir Next, Segoe UI, sans-serif;
+        font-weight: 700;
+        font-size: clamp(1.2rem, 2vw, 1.45rem);
+        letter-spacing: -0.03em;
+        line-height: 1.05;
+        text-transform: uppercase;
+      }
+      .show-venue,
+      .show-note,
+      .show-when {
+        margin: 0;
+      }
+      .show-venue {
+        color: var(--ink);
+        font-size: 1rem;
+        line-height: 1.35;
+      }
+      .show-note {
+        color: var(--muted);
+        font-size: 0.98rem;
+        line-height: 1.35;
+      }
+      .show-when {
+        margin-top: 0.35rem;
+        color: var(--faint);
+        font-size: 0.92rem;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+      }
+      .show-tickets {
+        margin-top: auto;
+        align-self: stretch;
+      }
+      @media (min-width: 720px) {
+        .show-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (min-width: 960px) {
+        .show-grid {
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+      }
+      @media (max-width: 720px) {
+        .nav {
+          flex-wrap: wrap;
+          row-gap: 0.45rem;
+        }
+      }
+    </style>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -43,6 +128,7 @@
       <div class="wrap header-inner">
         <a class="wordmark" href="#top">CJ Bishop</a>
         <nav class="nav" aria-label="Primary">
+          <a href="#shows">Shows</a>
           <a href="#standup">Stand-up</a>
           <a href="#podcast">Podcast</a>
           <a href="#booking">Booking</a>
@@ -107,9 +193,67 @@
         </div>
       </section>
 
+      <section class="section" aria-labelledby="shows-title">
+        <div class="wrap">
+          <p class="section-kicker" id="shows"><span>01</span> Live</p>
+          <h2 id="shows-title">Upcoming Shows</h2>
+          <!-- Edit a card here to add or change a show. -->
+          <div class="show-grid">
+            <article class="show-card">
+              <p class="show-badge">FEB 18</p>
+              <div class="show-copy">
+                <h3 class="show-city">Stephenville, NL</h3>
+                <p class="show-venue">Arts &amp; Culture Centre</p>
+                <p class="show-note">with Wes Barker</p>
+                <p class="show-when">Thursday · 8:00 PM</p>
+              </div>
+              <a
+                class="button button-fill show-tickets"
+                href="https://www.wesbarker.ca/stephenville-feb-18-2027"
+                target="_blank"
+                rel="noreferrer"
+                >Tickets →<span class="sr-only"> for Stephenville, NL (opens in a new tab)</span></a
+              >
+            </article>
+            <article class="show-card">
+              <p class="show-badge">FEB 19</p>
+              <div class="show-copy">
+                <h3 class="show-city">Corner Brook, NL</h3>
+                <p class="show-venue">Arts &amp; Culture Centre</p>
+                <p class="show-note">with Wes Barker</p>
+                <p class="show-when">Friday · 8:00 PM</p>
+              </div>
+              <a
+                class="button button-fill show-tickets"
+                href="https://www.wesbarker.ca/corner-brook-feb-19-2027"
+                target="_blank"
+                rel="noreferrer"
+                >Tickets →<span class="sr-only"> for Corner Brook, NL (opens in a new tab)</span></a
+              >
+            </article>
+            <article class="show-card">
+              <p class="show-badge">FEB 21</p>
+              <div class="show-copy">
+                <h3 class="show-city">Labrador City, NL</h3>
+                <p class="show-venue">Arts &amp; Culture Centre</p>
+                <p class="show-note">with Wes Barker</p>
+                <p class="show-when">Sunday · 8:00 PM</p>
+              </div>
+              <a
+                class="button button-fill show-tickets"
+                href="https://www.wesbarker.ca/labrador-city-feb-21-2027"
+                target="_blank"
+                rel="noreferrer"
+                >Tickets →<span class="sr-only"> for Labrador City, NL (opens in a new tab)</span></a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="section" aria-labelledby="standup-title">
         <div class="wrap">
-          <p class="section-kicker" id="standup"><span>01</span> Watch</p>
+          <p class="section-kicker" id="standup"><span>02</span> Watch</p>
           <h2 id="standup-title">Stand-up</h2>
           <p class="lede">Sets from Levity Comedy Club, ComedyWorks Denver, and The Zoetic.</p>
           <div class="video-grid">
@@ -266,7 +410,7 @@
 
       <section class="section band" aria-labelledby="podcast-title">
         <div class="wrap">
-          <p class="section-kicker" id="podcast"><span>02</span> Podcast</p>
+          <p class="section-kicker" id="podcast"><span>03</span> Podcast</p>
           <h2 id="podcast-title" class="show-title">
             <cite>No, But Seriously Though</cite>
           </h2>
@@ -320,7 +464,7 @@
       <section class="section" aria-labelledby="booking-title">
         <div class="wrap booking-layout">
           <div>
-            <p class="section-kicker" id="booking"><span>03</span> Contact</p>
+            <p class="section-kicker" id="booking"><span>04</span> Contact</p>
             <h2 id="booking-title">Booking</h2>
             <p class="lede">For booking, reach CJ directly.</p>
             <a class="email-display" data-email-display href="mailto:cjbishopcomedy@gmail.com"
